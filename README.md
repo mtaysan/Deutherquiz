@@ -2,7 +2,7 @@
 
 Bu proje, popüler bilgi ve fetih oyunu "Triviador" (Bil ve Fethet) mekaniklerinden esinlenerek **sınıf içi eğitim ve etkinlikler** için geliştirilmiş **tamamen tarayıcı tabanlı** ve **gerçek zamanlı** bir çok oyunculu quiz oyunudur.
 
-Özellikle Almanya'nın bölgeleri (401 İlçe / Landkreise) üzerinde geçen bu versiyon, öğrencilerin telefonlarını birer kontrolcü (gamepad) olarak kullanarak akıllı tahta (veya projeksiyon) ekranındaki ana harita üzerinden birbiriyle yarışmasını sağlar.
+Özellikle Almanya'nın bölgeleri üzerinde geçen bu versiyon, öğrencilerin telefonlarını birer kontrolcü (gamepad) olarak kullanarak akıllı tahta (veya projeksiyon) ekranındaki ana harita üzerinden birbiriyle yarışmasını sağlar.
 
 ##  Özellikler
 
