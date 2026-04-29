@@ -1,0 +1,344 @@
+{
+  "meta": { "language": "de", "version": "1.0" },
+  "categories": [
+    {
+      "id": "geographie",
+      "name": "Geographie",
+      "icon": "🌍",
+      "questions": [
+        {
+          "id": "geo_001", "type": "multiple_choice",
+          "text": "Welches ist das flächenmäßig größte Bundesland Deutschlands?",
+          "options": ["Niedersachsen", "Bayern", "Baden-Württemberg", "Nordrhein-Westfalen"],
+          "answer": 1, "duration": 20
+        },
+        {
+          "id": "geo_002", "type": "numeric",
+          "text": "Wie viele Bundesländer hat Deutschland?",
+          "answer": 16, "tolerance": 0, "unit": "", "duration": 15
+        },
+        {
+          "id": "geo_003", "type": "multiple_choice",
+          "text": "An welchem Fluss liegt die Hauptstadt Berlin?",
+          "options": ["Elbe", "Rhein", "Spree", "Oder"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "geo_004", "type": "numeric",
+          "text": "Wie viele Einwohner hat Berlin (in Millionen, gerundet auf eine Dezimalstelle)?",
+          "answer": 3.7, "tolerance": 0.3, "unit": "Mio.", "duration": 25
+        },
+        {
+          "id": "geo_005", "type": "multiple_choice",
+          "text": "Welcher Fluss bildet die Grenze zwischen Deutschland und Polen?",
+          "options": ["Weser", "Oder", "Elbe", "Rhein"],
+          "answer": 1, "duration": 20
+        },
+        {
+          "id": "geo_006", "type": "multiple_choice",
+          "text": "In welchem Bundesland liegt die Stadt Hamburg?",
+          "options": ["Niedersachsen", "Schleswig-Holstein", "Hamburg", "Mecklenburg-Vorpommern"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "geo_007", "type": "numeric",
+          "text": "Wie viele Kilometer lang ist die deutsche Nordseeküste (ungefähr)?",
+          "answer": 887, "tolerance": 150, "unit": "km", "duration": 30
+        },
+        {
+          "id": "geo_008", "type": "multiple_choice",
+          "text": "Welches Gebirge liegt an der Grenze zwischen Deutschland und Österreich/Schweiz?",
+          "options": ["Schwarzwald", "Harz", "Alpen", "Erzgebirge"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "geo_009", "type": "multiple_choice",
+          "text": "Wo liegt der Bodensee?",
+          "options": ["An der Grenze zu Frankreich", "An der Grenze zu Österreich und Schweiz", "In Bayern", "In Thüringen"],
+          "answer": 1, "duration": 20
+        },
+        {
+          "id": "geo_010", "type": "numeric",
+          "text": "Wie hoch ist die Zugspitze, Deutschlands höchster Berg (in Metern)?",
+          "answer": 2962, "tolerance": 50, "unit": "m", "duration": 25
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "name": "Geschichte",
+      "icon": "📜",
+      "questions": [
+        {
+          "id": "his_001", "type": "numeric",
+          "text": "In welchem Jahr wurde die Berliner Mauer gebaut?",
+          "answer": 1961, "tolerance": 0, "unit": "", "duration": 20
+        },
+        {
+          "id": "his_002", "type": "multiple_choice",
+          "text": "In welchem Jahr fiel die Berliner Mauer?",
+          "options": ["1987", "1988", "1989", "1990"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "his_003", "type": "numeric",
+          "text": "In welchem Jahr wurde das Deutsche Reich gegründet?",
+          "answer": 1871, "tolerance": 0, "unit": "", "duration": 20
+        },
+        {
+          "id": "his_004", "type": "multiple_choice",
+          "text": "Wer war der erste Bundeskanzler der Bundesrepublik Deutschland?",
+          "options": ["Helmut Schmidt", "Willy Brandt", "Konrad Adenauer", "Ludwig Erhard"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "his_005", "type": "multiple_choice",
+          "text": "Wann fand die deutsche Wiedervereinigung statt?",
+          "options": ["1989", "1990", "1991", "1992"],
+          "answer": 1, "duration": 15
+        },
+        {
+          "id": "his_006", "type": "numeric",
+          "text": "In welchem Jahr endete der Zweite Weltkrieg in Europa?",
+          "answer": 1945, "tolerance": 0, "unit": "", "duration": 15
+        },
+        {
+          "id": "his_007", "type": "multiple_choice",
+          "text": "Welche Stadt war die Hauptstadt des Deutschen Reiches?",
+          "options": ["München", "Frankfurt", "Berlin", "Dresden"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "his_008", "type": "multiple_choice",
+          "text": "Wann wurde die Weimarer Republik ausgerufen?",
+          "options": ["1914", "1918", "1920", "1933"],
+          "answer": 1, "duration": 20
+        }
+      ]
+    },
+    {
+      "id": "wissenschaft",
+      "name": "Wissenschaft & Technik",
+      "icon": "🔬",
+      "questions": [
+        {
+          "id": "wis_001", "type": "multiple_choice",
+          "text": "Wer erfand das Automobil (Benzin-betrieben)?",
+          "options": ["Werner von Siemens", "Karl Benz", "Rudolf Diesel", "Nikolaus Otto"],
+          "answer": 1, "duration": 20
+        },
+        {
+          "id": "wis_002", "type": "multiple_choice",
+          "text": "Albert Einstein wurde in welcher Stadt geboren?",
+          "options": ["Berlin", "München", "Ulm", "Heidelberg"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "wis_003", "type": "numeric",
+          "text": "In welchem Jahr wurde Albert Einstein geboren?",
+          "answer": 1879, "tolerance": 2, "unit": "", "duration": 20
+        },
+        {
+          "id": "wis_004", "type": "multiple_choice",
+          "text": "Wer entdeckte die Röntgenstrahlen?",
+          "options": ["Max Planck", "Wilhelm Röntgen", "Heinrich Hertz", "Max von Laue"],
+          "answer": 1, "duration": 15
+        },
+        {
+          "id": "wis_005", "type": "multiple_choice",
+          "text": "Welches Unternehmen stellt den Wagen 'Golf' her?",
+          "options": ["BMW", "Mercedes-Benz", "Volkswagen", "Audi"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "wis_006", "type": "numeric",
+          "text": "In welchem Jahr wurde der erste Dieselmotor von Rudolf Diesel zum Laufen gebracht?",
+          "answer": 1897, "tolerance": 3, "unit": "", "duration": 25
+        }
+      ]
+    },
+    {
+      "id": "kultur",
+      "name": "Kultur & Sprache",
+      "icon": "🎭",
+      "questions": [
+        {
+          "id": "kul_001", "type": "multiple_choice",
+          "text": "Von wem stammt die Dichtung 'Faust'?",
+          "options": ["Friedrich Schiller", "Johann Wolfgang von Goethe", "Heinrich Heine", "Bertolt Brecht"],
+          "answer": 1, "duration": 15
+        },
+        {
+          "id": "kul_002", "type": "multiple_choice",
+          "text": "Welches Fest findet jährlich in München statt?",
+          "options": ["Karneval", "Oktoberfest", "Schützenfest", "Weinfest"],
+          "answer": 1, "duration": 15
+        },
+        {
+          "id": "kul_003", "type": "numeric",
+          "text": "Wie viele Buchstaben hat das deutsche Alphabet (inkl. Umlaute und ß)?",
+          "answer": 30, "tolerance": 1, "unit": "", "duration": 20
+        },
+        {
+          "id": "kul_004", "type": "multiple_choice",
+          "text": "Welche Sprache ist die Amtssprache Deutschlands?",
+          "options": ["Österreichisch", "Hochdeutsch / Deutsch", "Englisch", "Plattdeutsch"],
+          "answer": 1, "duration": 10
+        },
+        {
+          "id": "kul_005", "type": "multiple_choice",
+          "text": "Wer komponierte die Neunte Symphonie mit dem Schlussgesang 'Ode an die Freude'?",
+          "options": ["Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Franz Schubert"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "kul_006", "type": "multiple_choice",
+          "text": "Welches Märchen stammt von den Gebrüdern Grimm?",
+          "options": ["Der kleine Prinz", "Rotkäppchen", "Pinocchio", "Pippi Langstrumpf"],
+          "answer": 1, "duration": 15
+        },
+        {
+          "id": "kul_007", "type": "numeric",
+          "text": "In welchem Jahr erschien Goethes 'Faust – Der Tragödie erster Teil'?",
+          "answer": 1808, "tolerance": 5, "unit": "", "duration": 25
+        }
+      ]
+    },
+    {
+      "id": "wirtschaft",
+      "name": "Wirtschaft",
+      "icon": "💼",
+      "questions": [
+        {
+          "id": "wir_001", "type": "multiple_choice",
+          "text": "Welche Stadt ist das größte Finanzzentrum Deutschlands?",
+          "options": ["Berlin", "Hamburg", "Frankfurt am Main", "München"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "wir_002", "type": "multiple_choice",
+          "text": "Welche Währung verwendet Deutschland?",
+          "options": ["Deutsche Mark", "Euro", "Franc", "Pfund"],
+          "answer": 1, "duration": 10
+        },
+        {
+          "id": "wir_003", "type": "numeric",
+          "text": "In welchem Jahr wurde der Euro als Bargeld eingeführt?",
+          "answer": 2002, "tolerance": 0, "unit": "", "duration": 15
+        },
+        {
+          "id": "wir_004", "type": "multiple_choice",
+          "text": "Welches ist der größte Arbeitgeber in Deutschland nach Branche?",
+          "options": ["Automobilindustrie", "Gesundheitswesen", "Maschinenbau", "Landwirtschaft"],
+          "answer": 1, "duration": 20
+        },
+        {
+          "id": "wir_005", "type": "numeric",
+          "text": "Deutschland ist die wie-viel-größte Volkswirtschaft der Welt (2024)?",
+          "answer": 3, "tolerance": 1, "unit": "te", "duration": 20
+        }
+      ]
+    },
+    {
+      "id": "bundeslaender",
+      "name": "Bundesländer",
+      "icon": "🗺️",
+      "questions": [
+        {
+          "id": "bun_001", "type": "multiple_choice",
+          "text": "Was ist die Hauptstadt von Bayern?",
+          "options": ["Nürnberg", "Augsburg", "München", "Würzburg"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "bun_002", "type": "multiple_choice",
+          "text": "Was ist die Hauptstadt von Nordrhein-Westfalen?",
+          "options": ["Köln", "Dortmund", "Essen", "Düsseldorf"],
+          "answer": 3, "duration": 20
+        },
+        {
+          "id": "bun_003", "type": "multiple_choice",
+          "text": "Welches Bundesland hat das Schlosses Neuschwanstein?",
+          "options": ["Baden-Württemberg", "Bayern", "Thüringen", "Sachsen"],
+          "answer": 1, "duration": 15
+        },
+        {
+          "id": "bun_004", "type": "multiple_choice",
+          "text": "Welche Stadt ist die Hauptstadt von Hessen?",
+          "options": ["Frankfurt am Main", "Kassel", "Wiesbaden", "Darmstadt"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "bun_005", "type": "multiple_choice",
+          "text": "In welchem Bundesland liegt der Harz (Gebirge)?",
+          "options": ["Sachsen", "Sachsen-Anhalt", "Thüringen", "Mehrere Bundesländer"],
+          "answer": 3, "duration": 20
+        },
+        {
+          "id": "bun_006", "type": "multiple_choice",
+          "text": "Was ist die Hauptstadt von Sachsen?",
+          "options": ["Leipzig", "Chemnitz", "Zwickau", "Dresden"],
+          "answer": 3, "duration": 15
+        },
+        {
+          "id": "bun_007", "type": "multiple_choice",
+          "text": "Welches ist das bevölkerungsreichste Bundesland Deutschlands?",
+          "options": ["Bayern", "Baden-Württemberg", "Nordrhein-Westfalen", "Hessen"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "bun_008", "type": "numeric",
+          "text": "Wie viele Einwohner hat Nordrhein-Westfalen ungefähr (in Millionen)?",
+          "answer": 18, "tolerance": 1.5, "unit": "Mio.", "duration": 25
+        },
+        {
+          "id": "bun_009", "type": "multiple_choice",
+          "text": "Welches Bundesland grenzt im Norden an Dänemark?",
+          "options": ["Hamburg", "Mecklenburg-Vorpommern", "Schleswig-Holstein", "Bremen"],
+          "answer": 2, "duration": 15
+        },
+        {
+          "id": "bun_010", "type": "multiple_choice",
+          "text": "Was ist die Hauptstadt von Schleswig-Holstein?",
+          "options": ["Lübeck", "Flensburg", "Kiel", "Rostock"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "bun_011", "type": "multiple_choice",
+          "text": "Welche drei deutschen Bundesländer sind Stadtstaaten?",
+          "options": ["Berlin, Hamburg und München", "Berlin, Hamburg und Bremen", "Hamburg, Bremen und Köln", "Berlin, Frankfurt und Hamburg"],
+          "answer": 1, "duration": 20
+        },
+        {
+          "id": "bun_012", "type": "multiple_choice",
+          "text": "In welchem Bundesland liegt die Wartburg (UNESCO-Weltkulturerbe)?",
+          "options": ["Sachsen", "Hessen", "Thüringen", "Sachsen-Anhalt"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "bun_013", "type": "numeric",
+          "text": "Wie viele Quadratkilometer hat Bayern ungefähr?",
+          "answer": 70550, "tolerance": 3000, "unit": "km²", "duration": 30
+        },
+        {
+          "id": "bun_014", "type": "multiple_choice",
+          "text": "Welches ist das flächenmäßig kleinste Bundesland?",
+          "options": ["Bremen", "Saarland", "Berlin", "Hamburg"],
+          "answer": 0, "duration": 20
+        },
+        {
+          "id": "bun_015", "type": "multiple_choice",
+          "text": "Was ist die Hauptstadt von Brandenburg?",
+          "options": ["Cottbus", "Brandenburg an der Havel", "Potsdam", "Frankfurt (Oder)"],
+          "answer": 2, "duration": 20
+        },
+        {
+          "id": "bun_016", "type": "multiple_choice",
+          "text": "In welchem Bundesland liegt der Schwarzwald?",
+          "options": ["Bayern", "Baden-Württemberg", "Rheinland-Pfalz", "Hessen"],
+          "answer": 1, "duration": 15
+        }
+      ]
+    }
+  ]
+}
