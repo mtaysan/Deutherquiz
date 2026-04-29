@@ -54,8 +54,8 @@ class MapRenderer {
     this.g = svg.append('g').attr('id', 'regions-group');
 
     try {
-      // Fetch the Germany districts GeoJSON
-      const response = await fetch('https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/4_kreise/4_niedrig.geo.json');
+      // Fetch the Germany Regierungsbezirke GeoJSON (38 regions, perfect for classroom)
+      const response = await fetch('https://raw.githubusercontent.com/isellsoap/deutschlandGeoJSON/main/3_regierungsbezirke/4_niedrig.geo.json');
       const geojson = await response.json();
       
       this.regionsData = geojson.features;
