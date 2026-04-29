@@ -1,21 +1,21 @@
-# 🌍 Bil ve Fethet - Deutschland Edition (Classroom Quiz Game)
+#  Bil ve Fethet - Deutschland Edition (Classroom Quiz Game)
 
 Bu proje, popüler bilgi ve fetih oyunu "Triviador" (Bil ve Fethet) mekaniklerinden esinlenerek **sınıf içi eğitim ve etkinlikler** için geliştirilmiş **tamamen tarayıcı tabanlı** ve **gerçek zamanlı** bir çok oyunculu quiz oyunudur.
 
 Özellikle Almanya'nın bölgeleri (401 İlçe / Landkreise) üzerinde geçen bu versiyon, öğrencilerin telefonlarını birer kontrolcü (gamepad) olarak kullanarak akıllı tahta (veya projeksiyon) ekranındaki ana harita üzerinden birbiriyle yarışmasını sağlar.
 
-## 🚀 Özellikler
+##  Özellikler
 
-- **📱 Akıllı Telefon Entegrasyonu:** Oyuncular uygulamayı indirmeden sadece ekrandaki QR kodu okutarak oyuna anında katılabilirler.
-- **🗺️ Dinamik Harita ve D3.js:** Almanya'nın 401 bölgesini içeren (GeoJSON tabanlı) harita, SVG olarak dinamik bir şekilde render edilir.
-- **⚔️ Puan Tabanlı Fetih Mekaniği:** Oyuncular sorulara verdikleri cevapların *doğruluğuna* ve *hızına* göre puan kazanır. Puanlara göre (Örn: 800+ puan 3 şehir, 500+ puan 2 şehir vb.) haritada otomatik olarak çevreye doğru yayılırlar.
-- **💥 Rekabetçi Çakışma:** Oyuncular aynı anda aynı bölgeye genişlemeye çalışırsa, **o turda daha yüksek puan alan oyuncu** şehri ele geçirir (veya düşmandan çalar).
-- **⏱️ Ayarlanabilir Soru Süresi:** Oyunu başlatmadan önce, host (sunucu) ekranından soruların süresi ihtiyaca göre ayarlanabilir.
-- **☁️ %100 İstemci Taraflı (Client-Side):** Hiçbir veritabanı veya sunucu kurulumu gerektirmez. Bağlantılar [PeerJS](https://peerjs.com/) kullanılarak cihazlar arası (P2P) sağlanır. Doğrudan GitHub Pages üzerinden ücretsiz yayınlanabilir.
+- ** Akıllı Telefon Entegrasyonu:** Oyuncular uygulamayı indirmeden sadece ekrandaki QR kodu okutarak oyuna anında katılabilirler.
+- ** Dinamik Harita ve D3.js:** Almanya'nın 401 bölgesini içeren (GeoJSON tabanlı) harita, SVG olarak dinamik bir şekilde render edilir.
+- ** Puan Tabanlı Fetih Mekaniği:** Oyuncular sorulara verdikleri cevapların *doğruluğuna* ve *hızına* göre puan kazanır. Puanlara göre (Örn: 800+ puan 3 şehir, 500+ puan 2 şehir vb.) haritada otomatik olarak çevreye doğru yayılırlar.
+- ** Rekabetçi Çakışma:** Oyuncular aynı anda aynı bölgeye genişlemeye çalışırsa, **o turda daha yüksek puan alan oyuncu** şehri ele geçirir (veya düşmandan çalar).
+- ** Ayarlanabilir Soru Süresi:** Oyunu başlatmadan önce, host (sunucu) ekranından soruların süresi ihtiyaca göre ayarlanabilir.
+- ** %100 İstemci Taraflı (Client-Side):** Hiçbir veritabanı veya sunucu kurulumu gerektirmez. Bağlantılar [PeerJS](https://peerjs.com/) kullanılarak cihazlar arası (P2P) sağlanır. Doğrudan GitHub Pages üzerinden ücretsiz yayınlanabilir.
 
 ---
 
-## 🛠️ Kurulum ve Kullanım (GitHub Pages)
+## Kurulum ve Kullanım (GitHub Pages)
 
 Bu proje statik dosyalardan (`HTML`, `CSS`, `JS`) oluştuğu için herhangi bir backend kurulumu gerektirmez.
 
@@ -28,7 +28,7 @@ Bu proje statik dosyalardan (`HTML`, `CSS`, `JS`) oluştuğu için herhangi bir 
 
 ---
 
-## 📁 Proje Yapısı
+## Proje Yapısı
 
 - `index.html` : Ana oyun tahtası ve lobi ekranı (Akıllı Tahta / Host için).
 - `controller.html` : Oyuncuların telefonlarında açılan gamepad (kontrolcü) arayüzü.
@@ -41,7 +41,7 @@ Bu proje statik dosyalardan (`HTML`, `CSS`, `JS`) oluştuğu için herhangi bir 
 
 ---
 
-## 🔒 Güvenlik Notu
+## Güvenlik Notu
 
 Proje %100 Frontend (İstemci taraflı) olduğu için:
 - **API Anahtarı (API Key)** kullanılmamaktadır.
@@ -49,7 +49,7 @@ Proje %100 Frontend (İstemci taraflı) olduğu için:
 - Oyuncuların birbirine bağlanması PeerJS'in ücretsiz cloud sunucuları üzerinden P2P (Kişiden kişiye) olarak gerçekleşir.
 - Bu nedenle projenin kaynak kodlarını public (herkese açık) olarak GitHub'da yayınlamanızda **hiçbir güvenlik riski veya açığı yoktur.** 
 
-## 📝 Soruları Nasıl Düzenlerim?
+## Soruları Nasıl Düzenlerim?
 
 Kendi dersinize veya konunuza uygun sorular eklemek için `data/questions.json` dosyasını açmanız yeterlidir.
 
